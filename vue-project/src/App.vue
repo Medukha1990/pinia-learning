@@ -13,6 +13,8 @@ import HelloWorld from './components/HelloWorld.vue'
       <nav>
         <RouterLink to="/">Home</RouterLink>
         <RouterLink to="/about">About</RouterLink>
+        <RouterLink to="/myView">My view</RouterLink>
+        <RouterLink to="/myInfo">My info</RouterLink>
       </nav>
     </div>
   </header>
